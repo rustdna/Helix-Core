@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Chakra Petch', 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #060806;
+    color: #edf2ed;
+    overflow-x: hidden;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smooth custom scrollbars in carbon & Nvidia green */
+.smooth-scroll-panel {
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: #2f421a #0b0f0b;
+}
+
+.smooth-scroll-panel::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.smooth-scroll-panel::-webkit-scrollbar-track {
+  background: #0b0f0b;
+}
+
+.smooth-scroll-panel::-webkit-scrollbar-thumb {
+  background: #273717;
+  border-radius: 3px;
+}
+
+.smooth-scroll-panel::-webkit-scrollbar-thumb:hover {
+  background: #76b900;
+}
+
+/* Custom range slider for Nvidia precision feel */
+input[type='range'].nvidia-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type='range'].nvidia-range::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 2px;
+  background: #1f2a1f;
+}
+
+input[type='range'].nvidia-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  margin-top: -5px;
+  border-radius: 2px;
+  background: #76b900;
+  border: 1px solid #a6e22e;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1), background-color 150ms ease;
+}
+
+input[type='range'].nvidia-range::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+  background: #8fd400;
+}
